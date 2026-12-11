@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nuevos modelos de negocio | Cairo José Carvajal Pérez</title>
+<meta name="claude:search" content="Página web educativa sobre los nuevos modelos de negocio sostenibles: economía circular, colaborativa, producto como servicio, bien común, economía azul y economía social. Incluye comparador lineal frente a circular, las 7 R, empresas de ejemplo y un test interactivo. Estilo índigo con amarillo girasol y un anillo de texto giratorio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F1FF;--ink:#1E1B4B;--soft:#4B4880;--ultra:#4338CA;--sun:#F7B32B;--rose:#E85D75;--card:#FFFFFF;--line:#D9D5F5;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15132E;--ink:#ECEBFF;--soft:#B5B2E0;--ultra:#8B85FF;--sun:#F7B32B;--rose:#FF8AA0;--card:#1F1C42;--line:#34306A;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#15132E;--ink:#ECEBFF;--soft:#B5B2E0;--ultra:#8B85FF;--sun:#F7B32B;--rose:#FF8AA0;--card:#1F1C42;--line:#34306A;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",Georgia,sans-serif;line-height:1.05;margin:0 0 .5em}
+h2{font-size:clamp(2rem,5vw,3.4rem);font-weight:800;letter-spacing:-.02em}
+h3{font-size:1.4rem}
+p{max-width:62ch}
+a{color:var(--ultra)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 1.25rem}
+section{padding:5rem 0}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+nav .wrap{display:flex;gap:1.2rem;align-items:center;overflow-x:auto;padding-block:.8rem;white-space:nowrap}
+nav a{text-decoration:none;color:var(--soft);font-weight:600;font-size:.95rem}
+nav a:hover{color:var(--ultra)}
+nav b{font-family:"Bricolage Grotesque";color:var(--ink);margin-right:auto}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+/* hero */
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:2rem;align-items:center;min-height:82vh;padding:3rem 0}
+.hero h1{font-size:clamp(3rem,9vw,6.5rem);font-weight:800;letter-spacing:-.035em}
+.hero p{font-size:1.2rem;color:var(--soft)}
+.autor{display:inline-block;margin-top:1rem;padding:.7rem 1.1rem;border-radius:14px;background:var(--ultra);color:#fff;font-weight:600}
+.autor span{display:block;font-size:.85rem;font-weight:400;opacity:.85}
+.ring{position:relative;width:min(440px,100%);aspect-ratio:1;margin:auto}
+.ring svg{width:100%;height:100%;animation:spin 40s linear infinite}
+.ring text{font:800 21px "Bricolage Grotesque",sans-serif;fill:var(--ultra);letter-spacing:2px}
+.ring .core{position:absolute;inset:26%;border-radius:50%;background:var(--sun);display:grid;place-items:center;text-align:center;color:#1E1B4B;font:800 clamp(1.1rem,3vw,1.6rem)/1.1 "Bricolage Grotesque";padding:1rem}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.ring svg{animation:none}html{scroll-behavior:auto}}
+/* lineal vs circular */
+.switch{display:inline-flex;border:2px solid var(--ultra);border-radius:999px;overflow:hidden;margin:1rem 0 2rem}
+.switch button{border:0;background:none;color:var(--ultra);font:600 1rem Figtree;padding:.6rem 1.3rem;cursor:pointer}
+.switch button[aria-pressed="true"]{background:var(--ultra);color:#fff}
+.flow{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;font-weight:600}
+.flow span{padding:.8rem 1.1rem;border-radius:12px;background:var(--card);border:1px solid var(--line)}
+.flow i{font-style:normal;color:var(--rose);font-size:1.4rem}
+.flow .end{background:var(--rose);color:#fff;border:0}
+.flow .loop{background:var(--sun);color:#1E1B4B;border:0}
+/* modelos */
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.5rem 0}
+.tabs button{border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 .95rem Figtree;padding:.55rem 1rem;border-radius:999px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.panel{display:grid;grid-template-columns:1.3fr 1fr;gap:2.5rem;background:var(--card);border-radius:28px;padding:2.5rem;border:1px solid var(--line)}
+.panel h3{font-size:clamp(1.8rem,4vw,2.6rem)}
+.panel ul{padding-left:1.2rem;margin:0}
+.panel li{margin-bottom:.4rem}
+.ej{background:var(--bg);border-radius:18px;padding:1.4rem}
+.ej h4{margin:0 0 .6rem;font-family:"Bricolage Grotesque";font-size:1.1rem;color:var(--ultra)}
+/* R */
+.rs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;list-style:none;padding:0;counter-reset:r}
+.rs li{counter-increment:r;padding:1.2rem;border-left:4px solid var(--sun);background:var(--card)}
+.rs li::before{content:counter(r);font:800 2.4rem "Bricolage Grotesque";color:var(--ultra);display:block}
+.rs b{display:block;font-size:1.1rem}
+.rs small{color:var(--soft)}
+/* empresas */
+table{width:100%;border-collapse:collapse;min-width:560px}
+.tw{overflow-x:auto}
+th,td{text-align:left;padding:.9rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:"Bricolage Grotesque";color:var(--soft);font-weight:700}
+td:first-child{font-weight:600}
+/* ods + quiz */
+.ods{background:var(--ultra);color:#fff;border-radius:32px;padding:3rem 2.5rem}
+.ods h2{color:var(--sun)}
+.ods p{color:#E4E2FF}
+.quiz{margin-top:2rem;display:grid;gap:1.4rem}
+.q{background:rgba(255,255,255,.1);border-radius:18px;padding:1.3rem}
+.q p{margin:0 0 .8rem;font-weight:600;color:#fff}
+.q button{margin:.25rem .3rem .25rem 0;border:2px solid #fff;background:none;color:#fff;font:600 .95rem Figtree;padding:.5rem .9rem;border-radius:10px;cursor:pointer}
+.q button.ok{background:var(--sun);border-color:var(--sun);color:#1E1B4B}
+.q button.ko{background:#E85D75;border-color:#E85D75}
+.q output{display:block;margin-top:.5rem;color:#E4E2FF}
+#score{font:800 1.6rem "Bricolage Grotesque";color:var(--sun)}
+footer{padding:3rem 0;border-top:1px solid var(--line);color:var(--soft)}
+footer strong{color:var(--ink);font-family:"Bricolage Grotesque";font-size:1.3rem;display:block}
+@media (max-width:800px){.hero,.panel{grid-template-columns:1fr}.panel{padding:1.6rem}section{padding:3.5rem 0}.ods{padding:2rem 1.3rem}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>UD5</b><a href="#cambio">El cambio</a><a href="#modelos">Modelos</a><a href="#erres">Las R</a><a href="#empresas">Empresas</a><a href="#test">Test</a></div></nav>
+
+<header class="wrap hero">
+  <div>
+    <h1>Nuevos modelos de negocio</h1>
+    <p>Unidad 5: sostenibilidad aplicada al sistema productivo. Cómo las empresas ganan dinero sin agotar el planeta: economía circular, colaborativa, del bien común y producción responsable.</p>
+    <div class="autor">Cairo José Carvajal Pérez<span>1º DAM, Sostenibilidad aplicada al sistema productivo</span></div>
+  </div>
+  <div class="ring" aria-hidden="true">
+    <svg viewBox="0 0 300 300"><defs><path id="c" d="M150,150 m-125,0 a125,125 0 1,1 250,0 a125,125 0 1,1 -250,0"/></defs>
+    <text><textPath href="#c">REPENSAR ✦ REDUCIR ✦ REUTILIZAR ✦ REPARAR ✦ RECICLAR ✦ COMPARTIR ✦</textPath></text></svg>
+    <div class="core">Lo que sobra vuelve a empezar</div>
+  </div>
+</header>
+
+<section id="cambio"><div class="wrap">
+  <h2>De la línea al círculo</h2>
+  <p>El modelo tradicional extrae, fabrica, usa y tira. Los nuevos modelos cierran el ciclo: los residuos se convierten en recursos y el valor se mantiene el mayor tiempo posible.</p>
+  <div class="switch" role="group" aria-label="Elegir modelo">
+    <button aria-pressed="true" data-m="lin">Economía lineal</button><button aria-pressed="false" data-m="cir">Economía circular</button>
+  </div>
+  <div class="flow" id="flow"></div>
+  <p id="flowtxt" style="margin-top:1.5rem;color:var(--soft)"></p>
+</div></section>
+
+<section id="modelos"><div class="wrap">
+  <h2>Los modelos, uno a uno</h2>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="panel" role="tabpanel" id="panel"></div>
+</div></section>
+
+<section id="erres"><div class="wrap">
+  <h2>Las 7 R, por orden de prioridad</h2>
+  <p>Reciclar es la última opción, no la primera: cuanto más arriba actúes, menos energía y materia se gasta.</p>
+  <ol class="rs">
+    <li><b>Rediseñar</b><small>Ecodiseño: pensar el producto para que dure y se desmonte.</small></li>
+    <li><b>Reducir</b><small>Consumir y fabricar solo lo necesario.</small></li>
+    <li><b>Reutilizar</b><small>Dar un segundo uso sin transformar.</small></li>
+    <li><b>Reparar</b><small>Alargar la vida útil y combatir la obsolescencia programada.</small></li>
+    <li><b>Renovar</b><small>Actualizar productos antiguos para nuevos usos.</small></li>
+    <li><b>Recuperar</b><small>Aprovechar piezas o energía de lo desechado.</small></li>
+    <li><b>Reciclar</b><small>Transformar el residuo en nueva materia prima.</small></li>
+  </ol>
+</div></section>
+
+<section id="empresas"><div class="wrap">
+  <h2>Empresas que ya lo hacen</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Empresa</th><th>Modelo</th><th>Qué hace</th></tr></thead>
+    <tbody>
+      <tr><td>Ecoalf</td><td>Circular</td><td>Ropa fabricada con plástico recogido del mar y redes de pesca.</td></tr>
+      <tr><td>BlaBlaCar</td><td>Colaborativa</td><td>Comparte asientos libres de coches particulares en viajes largos.</td></tr>
+      <tr><td>Wallapop / Vinted</td><td>Colaborativa</td><td>Compraventa de segunda mano entre particulares.</td></tr>
+      <tr><td>Too Good To Go</td><td>Circular</td><td>Vende packs de comida que los comercios iban a tirar.</td></tr>
+      <tr><td>Signify (Philips)</td><td>Producto como servicio</td><td>Vende “luz como servicio”: el cliente paga la iluminación, no las lámparas.</td></tr>
+      <tr><td>Patagonia</td><td>Bien común</td><td>Repara la ropa de sus clientes y destina sus beneficios a proteger la naturaleza.</td></tr>
+      <tr><td>Som Energia</td><td>Social y solidaria</td><td>Cooperativa sin ánimo de lucro de energía renovable gestionada por sus socios.</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section id="test"><div class="wrap"><div class="ods">
+  <h2>ODS 12: producción y consumo responsables</h2>
+  <p>Todos estos modelos empujan hacia el Objetivo de Desarrollo Sostenible 12 de la Agenda 2030: hacer más y mejor con menos, reducir residuos y que las empresas informen de su impacto. ¿Lo has pillado? Haz el test.</p>
+  <div class="quiz" id="quiz"></div>
+  <p id="score" aria-live="polite"></p>
+</div></div></section>
+
+<footer><div class="wrap"><strong>Hecho por Cairo José Carvajal Pérez</strong>1º DAM, Sostenibilidad aplicada al sistema productivo. Unidad 5: Nuevos modelos de negocio, 2026.</div></footer>
+
+<script>
+const F={lin:{s:["Extraer","Fabricar","Usar","Tirar"],t:"Recursos finitos que acaban en el vertedero. Genera contaminación y dependencia de materias primas."},
+cir:{s:["Diseñar","Producir","Usar","Reparar","Reciclar","Volver a producir"],t:"Los materiales circulan dentro del sistema. Menos residuos, menos extracción y nuevas oportunidades de negocio."}};
+function flow(m){const d=F[m];document.getElementById("flow").innerHTML=d.s.map((x,i)=>`<span class="${i==d.s.length-1?(m=="lin"?"end":"loop"):""}">${x}</span>`).join("<i>›</i>")+(m=="cir"?"<i>↺</i>":"");
+document.getElementById("flowtxt").textContent=d.t;document.querySelectorAll(".switch button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m==m))}
+document.querySelectorAll(".switch button").forEach(b=>b.onclick=()=>flow(b.dataset.m));flow("lin");
+
+const M=[
+{n:"Economía circular",d:"Mantiene productos, componentes y materiales en uso el mayor tiempo posible, imitando los ciclos de la naturaleza donde nada se desperdicia.",p:["Ecodiseño y análisis del ciclo de vida","Simbiosis industrial: el residuo de una empresa es la materia prima de otra","Logística inversa para recuperar productos usados"],e:["Ecoalf","Too Good To Go","Polígonos con simbiosis industrial"]},
+{n:"Economía colaborativa",d:"Personas y empresas comparten, intercambian o alquilan bienes y servicios infrautilizados, casi siempre a través de plataformas digitales.",p:["Se prioriza el acceso frente a la propiedad","Aprovecha recursos ociosos (coches, casas, herramientas)","Retos: regulación, derechos laborales y fiscalidad"],e:["BlaBlaCar","Wallapop, Vinted","Coches y bicis compartidos"]},
+{n:"Producto como servicio",d:"También llamado servitización: la empresa no vende el objeto, vende su uso. Así le interesa que el producto dure y sea fácil de reparar.",p:["Pago por uso o por suscripción","El fabricante mantiene la propiedad y el mantenimiento","Incentiva la durabilidad frente a la obsolescencia"],e:["Signify: luz como servicio","Renting de maquinaria","Software en la nube (SaaS)"]},
+{n:"Economía del bien común",d:"Propuesta de Christian Felber: el éxito de una empresa se mide por su aportación al bien común, no solo por el beneficio económico.",p:["Balance del bien común: dignidad, solidaridad, sostenibilidad, justicia y democracia","Certificaciones como B Corp","Transparencia con clientes y sociedad"],e:["Patagonia","Empresas con certificado B Corp","Banca ética"]},
+{n:"Economía azul",d:"Modelo de Gunter Pauli que busca soluciones inspiradas en la naturaleza, usando lo disponible localmente y generando empleo sin crear residuos.",p:["Cascadas de nutrientes y energía","Innovación basada en ecosistemas","Uso sostenible de mares y océanos"],e:["Cultivo de setas con posos de café","Energía de olas y mareas","Acuicultura sostenible"]},
+{n:"Economía social y solidaria",d:"Organizaciones que ponen a las personas y al entorno por delante del capital, con gestión democrática y reparto justo de los beneficios.",p:["Cooperativas, sociedades laborales y empresas de inserción","Comercio justo y consumo de proximidad (km 0)","Una persona, un voto"],e:["Som Energia","Cooperativas agrícolas andaluzas","Tiendas de comercio justo"]}];
+const T=document.getElementById("tabs"),P=document.getElementById("panel");
+function tab(i){P.innerHTML=`<div><h3>${M[i].n}</h3><p>${M[i].d}</p><ul>${M[i].p.map(x=>`<li>${x}</li>`).join("")}</ul></div><div class="ej"><h4>Ejemplos</h4><ul>${M[i].e.map(x=>`<li>${x}</li>`).join("")}</ul></div>`;
+T.querySelectorAll("button").forEach((b,j)=>b.setAttribute("aria-selected",i==j))}
+M.forEach((m,i)=>{const b=document.createElement("button");b.role="tab";b.textContent=m.n;b.onclick=()=>tab(i);T.append(b)});tab(0);
+
+const Q=[
+["¿Cuál es la R con mayor prioridad?",["Reciclar","Rediseñar","Reutilizar"],1,"Rediseñar: lo que no se diseña para durar, no dura."],
+["BlaBlaCar es un ejemplo de…",["Economía colaborativa","Economía azul","Economía lineal"],0,"Comparte asientos libres entre particulares."],
+["En el producto como servicio, la empresa vende…",["El objeto","El uso del objeto","Las materias primas"],1,"El cliente paga por usar, el fabricante mantiene el producto."],
+["¿Qué ODS trata la producción y el consumo responsables?",["ODS 7","ODS 12","ODS 15"],1,"El ODS 12 de la Agenda 2030."],
+["¿Quién propuso la economía del bien común?",["Gunter Pauli","Christian Felber","Adam Smith"],1,"Pauli es el autor de la economía azul."]];
+let ok=0,done=0;const Z=document.getElementById("quiz");
+Q.forEach(([q,o,c,ex])=>{const d=document.createElement("div");d.className="q";d.innerHTML=`<p>${q}</p>`;const out=document.createElement("output");
+o.forEach((t,i)=>{const b=document.createElement("button");b.textContent=t;b.onclick=()=>{d.querySelectorAll("button").forEach(x=>x.disabled=true);
+d.querySelectorAll("button")[c].classList.add("ok");if(i!=c)b.classList.add("ko");else ok++;done++;out.textContent=(i==c?"¡Correcto! ":"Casi. ")+ex;
+if(done==Q.length)document.getElementById("score").textContent=`Resultado: ${ok} de ${Q.length}`};d.append(b)});d.append(out);Z.append(d)});
+</script>
+</body>
+</html>
